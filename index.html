@@ -4,11 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Eshan Pandey</title>
-<meta name="description" content="Eshan Pandey: platform and backend engineer. Go, Rails, Kubernetes, GCP, AWS, WebRTC.">
+<meta name="description" content="Eshan Pandey: platform and backend engineer at Learnyst. Database migrations, multi-cloud moves, live video and AI search. Go, Rails, Kubernetes, GCP, AWS.">
+<meta name="theme-color" content="#0f1012">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%274%27 fill=%27%230d0e10%27/%3E%3Ctext x=%275%27 y=%2723%27 font-family=%27monospace%27 font-size=%2718%27 font-weight=%27700%27 fill=%27%23ff8a3d%27%3E$_%3C/text%3E%3C/svg%3E">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://eshanpandey.github.io/eshanpandey.github.io-/">
 <meta property="og:title" content="Eshan Pandey · Platform & Backend Engineer">
-<meta property="og:description" content="Terminal-style portfolio: Go, Rails, Kubernetes, GCP and WebRTC. Database migrations, multi-cloud moves and live video infrastructure.">
+<meta property="og:description" content="Platform and backend engineer. A zero-loss MySQL to AlloyDB cutover, an AWS to GCP move in 10 days, live video infrastructure and AI search, with the design notes and postmortems behind them.">
 <meta property="og:image" content="https://eshanpandey.github.io/eshanpandey.github.io-/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="627">
@@ -91,6 +93,8 @@
   @keyframes blink{50%{opacity:0}}
   .tag{color:var(--dim);max-width:68ch;margin:0}
   .tag em{color:var(--fg);font-style:normal}
+  .links{margin:12px 0 0;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+  .links a{color:var(--cyan)}
 
   section{display:grid;gap:12px}
   .cmd{margin:0;font-size:14px;font-weight:600;color:var(--fg);word-break:break-word}
@@ -187,14 +191,16 @@
 <span class="d">[</span><span class="s">  OK  </span><span class="d">]</span> Migrated <span class="k">mysql</span> → <span class="k">alloydb</span>: 365/365 tables, 0 rows lost
 <span class="d">[</span><span class="s">  OK  </span><span class="d">]</span> Moved workloads <span class="k">aws</span> → <span class="k">gcp</span> in 10 days
 <span class="d">[</span><span class="s">  OK  </span><span class="d">]</span> Started <span class="k">livekit-recorder.service</span>
+<span class="d">[</span><span class="s">  OK  </span><span class="d">]</span> Built <span class="k">ai-search</span> v1: hybrid retrieval, grounded overview
 <span class="d">[</span><span class="s">  OK  </span><span class="d">]</span> Reached target <span class="n">on-call.target</span></pre>
     <button type="button" class="easy" data-view-toggle>Too difficult to read? <u>Click here</u> for the simple version</button>
     <h1>Eshan Pandey<span class="cur"></span></h1>
-    <p class="tag">Platform &amp; backend engineer. <em>3 years</em> running production infrastructure on <em>AWS and GCP</em>. I migrate databases, move clouds, and keep live video streaming up. Go and Ruby on Rails, Kubernetes underneath.</p>
+    <p class="tag">Platform &amp; backend engineer at <em>Learnyst</em>, on <em>GCP and AWS</em>. I migrate databases without losing rows, move clouds, keep live video streaming up, and now build AI search on top of it all. Go and Ruby on Rails, Kubernetes underneath.</p>
+    <p class="links"><a href="mailto:pandeyeshan13@gmail.com">email</a><span class="d">·</span><a href="https://github.com/eshanpandey" target="_blank" rel="noopener">github</a><span class="d">·</span><a href="https://leetcode.com/u/03_Eshan/" target="_blank" rel="noopener">leetcode</a><span class="d">·</span><a href="#contact">contact/</a></p>
   </header>
 
   <nav class="nav" aria-label="Sections"><span class="d">$ ls /</span>
-    <a href="#whoami">whoami/</a><a href="#metrics">metrics/</a><a href="#migration">runbooks/</a><a href="#postmortems">postmortems/</a><a href="#experience">career/</a><a href="#systems">systems/</a><a href="#perf">perf/</a><a href="#tools">tools/</a><a href="#now">wip/</a><a href="#oncall">pager/</a><a href="#stack">stack/</a><a href="#contact">contact/</a><a href="#shell">shell</a>
+    <a href="#whoami">whoami/</a><a href="#metrics">metrics/</a><a href="#migration">runbooks/</a><a href="#postmortems">postmortems/</a><a href="#aisearch">ai-search/</a><a href="#experience">career/</a><a href="#systems">systems/</a><a href="#perf">perf/</a><a href="#tools">tools/</a><a href="#oncall">pager/</a><a href="#stack">stack/</a><a href="#contact">contact/</a><a href="#shell">shell</a>
     <span class="d hint">press <kbd>/</kbd> for the shell</span>
   </nav>
 
@@ -209,7 +215,7 @@
   <span class="k">"languages"</span>: [<span class="s">"go"</span>, <span class="s">"ruby"</span>, <span class="s">"javascript"</span>, <span class="s">"python"</span>, <span class="s">"sql"</span>],
   <span class="k">"clouds"</span>: [<span class="s">"gcp"</span>, <span class="s">"aws"</span>, <span class="s">"linode"</span>],
   <span class="k">"on_call"</span>: <span class="n">true</span>,
-  <span class="k">"focus"</span>: [<span class="s">"db migrations"</span>, <span class="s">"multi-cloud"</span>, <span class="s">"kubernetes"</span>, <span class="s">"webrtc"</span>, <span class="s">"rag"</span>]
+  <span class="k">"focus"</span>: [<span class="s">"db migrations"</span>, <span class="s">"multi-cloud"</span>, <span class="s">"kubernetes"</span>, <span class="s">"webrtc"</span>, <span class="s">"ai search"</span>]
 }
 <span class="d">HTTP/2 200 · content-type: application/json · x-response-time: 12ms</span></pre>
   </section>
@@ -226,6 +232,8 @@
 <span class="k">eshan_cutover_rows_lost</span>                              <span class="n">0</span>
 <span class="k">eshan_db_cutover_window_hours</span>{db=<span class="s">"core"</span>}           <span class="n">3</span>
 <span class="k">eshan_gas_reduction_percent</span>{contract=<span class="s">"cryptoballot"</span>}    <span class="n">25</span>
+<span class="k">eshan_ai_search_recall_percent</span>{scope=<span class="s">"school"</span>,was=<span class="s">"22"</span>}   <span class="n">65</span>
+<span class="k">eshan_ai_search_eval_passed</span>{set=<span class="s">"real_queries"</span>,of=<span class="s">"37"</span>} <span class="n">31</span>
 <span class="k">eshan_awards_total</span>{name=<span class="s">"bravo"</span>,year=<span class="s">"2025"</span>}          <span class="n">1</span></pre>
   </section>
 
@@ -253,7 +261,7 @@ Heterogeneous migration with a blue-green cluster:
   · MySQL is only ever read, so rollback stays a DNS flip away
 
 <span class="n">## consequences</span>
-<span class="s">+</span> AlloyDB embeddings and RAG course discovery are unblocked <span class="d">(see wip/)</span>
+<span class="s">+</span> vector search next to the app data, which AI search now builds on <span class="d">(see ai-search/)</span>
 <span class="s">+</span> better write tail latency and reliability under bursts
 <span class="r">-</span> two engines, different types and SQL semantics, synced live
 <span class="r">-</span> MySQL-isms hide in app code <span class="d">(so I built a scanner, see tools/)</span></pre>
@@ -277,6 +285,22 @@ Heterogeneous migration with a blue-green cluster:
 <span class="d">03:33</span> reset 367 sequences, ANALYZE full DB
 <span class="d">03:54</span> <span class="n">DNS flip</span> to the new cluster, IPv4 + IPv6 verified
 <span class="d">04:1x</span> <span class="s">91% of traffic on AlloyDB</span>. done inside the window</pre>
+    <p class="cmd"><span class="ps">$</span> cat <span class="path">docs/retro/verification.md</span> <span class="c"># the cutover was clean. the checks were weaker than they looked.</span></p>
+<pre class="out wrap"><span class="n"># what I'd do differently next migration</span>
+<span class="k">1</span> SUM(id) is not a content check. it passed a row that was 3.5 months stale.
+  make a content hash the gate on every mutable table; count + id-range only
+  on append-only ones.
+<span class="k">2</span> validators are read-only on both sides. the one that also "fixed" gaps is
+  the one that deleted live rows. mutation is a separate, gated, dry-run job.
+<span class="k">3</span> a pass signal must be able to fail. "skipped=0" read the same stale snapshot
+  and could never go red. seed a known-bad control row; prove the detector trips.
+<span class="k">4</span> verify three layers, none substitutes for another:
+    schema/types   pre-flight scan of every risky type class before data moves
+    heap data      content hash, not id sums
+    indexes        pg_amcheck with heapallindexed, plus a scan for invalid indexes
+<span class="k">5</span> run a drift sweep continuously during CDC, not only on freeze night.
+<span class="k">6</span> equal at rest is not equal when read. query-layer bugs (sort order, boolean
+  vs smallint, pooler leaks) need shadow reads through the app, not a data sweep.</pre>
   </section>
 
   <section id="postmortems" aria-labelledby="h-pm">
@@ -335,6 +359,21 @@ Heterogeneous migration with a blue-green cluster:
           10-minute scale-down stabilization</pre>
       </details>
       <details class="pm">
+        <summary><span class="sev sev-high">INFRA</span> A node scale-down that crashed a service it never touched</summary>
+<pre class="out wrap"><span class="k">symptom</span>   alert: the live-class resource manager restarted once. ~4s down, no user
+          impact found, nothing in its own code changed
+<span class="k">chain</span>     autoscaler removed an underused node → one connection-pooler replica on it
+          got SIGTERM → the pooler stops taking new clients and waits for old ones
+          → the service never closes its pooled connections → 30s grace runs out,
+          pooler killed, sockets cut
+<span class="k">cause</span>     the cut landed on an <em>idle</em> pooled client, outside any query. the pool
+          re-emits that as an 'error' event, the pool had no error listener, and in
+          Node an unhandled 'error' event throws. uncaught → process exit 1.
+<span class="k">fix</span>       one pool-level error listener. the pool already drops the dead client;
+          the next query just opens a new connection.
+<span class="k">lesson</span>    no try/catch can catch a failure that happens between queries.</pre>
+      </details>
+      <details class="pm">
         <summary><span class="sev sev-high">INFRA</span> Deploys failing: "IP space exhausted" with half the cluster idle</summary>
 <pre class="out wrap"><span class="k">symptom</span>   a rolling deploy couldn't schedule pods, and the autoscaler couldn't add nodes
 <span class="k">math</span>      one /19 pod range shared by six clusters. at 110 max pods per node, each
@@ -367,6 +406,129 @@ Heterogeneous migration with a blue-green cluster:
     </div>
   </section>
 
+  <section id="aisearch" aria-labelledby="h-ais">
+    <p class="cmd" id="h-ais"><span class="ps">$</span> cat <span class="path">docs/design/ai-search.md</span> <span class="c"># natural-language search on a school's store. I lead it.</span></p>
+<pre class="out wrap adr"><span class="n"># AI search, v1</span>
+<span class="k">status</span>  <span class="s">built</span> · in code review · running on dev · <span class="r">not on prod yet</span>
+<span class="k">owner</span>   eshan (lead + dev: design, retrieval, backend, eval)
+
+<span class="n">## what a visitor gets</span>
+They type a question on a school's store, e.g. "how do I build a gundam", and get:
+  · products the store sells that match by title or by lesson content, each
+    with the lesson, the video moment and a snippet
+  · an AI overview: 2–4 sentences written <span class="b">only</span> from that school's matched
+    lesson text, or nothing at all
+
+<span class="n">## rules that must stay true</span>
+<span class="k">1</span> the product backend decides access. the AI service only searches inside the
+  courses it is handed. results, overview and spaces all go through the same
+  visibility rule as the store page, so they can't disagree with it.
+<span class="k">2</span> never break search. AI off, slow, over budget or malformed answer → title
+  matches with aiUsed:false. never an error.
+<span class="k">3</span> the overview is its own query, so a slow model never delays the results.
+<span class="k">4</span> "no overview" is a normal answer: the passages are related but don't answer it.
+<span class="k">5</span> the search term is never stored or logged. only its length is.
+<span class="k">6</span> off by default, switched on per school.</pre>
+
+    <p class="cmd"><span class="ps">$</span> trace <span class="path">POST /ai-search</span> <span class="c"># one request, end to end</span></p>
+    <div class="pipe" data-pipe aria-label="AI search request path, click a stage for details">
+      <button type="button" class="node src" data-info="Query: a plain-language question from a visitor or learner. The backend checks the per-school switch, the answer cache, a per-school call budget and a failure pause before anything leaves the app."><small>guard</small>Question</button><span class="arrow" aria-hidden="true">──▶</span>
+      <button type="button" class="node" data-info="Two lanes over the lesson chunks the AI chat already indexes: a vector lane (embedding distance) and a keyword lane (OR of stemmed words, ranked). 100 rows each. Reusing the chat index meant v1 shipped with no new embedding pipeline."><small>retrieve</small>Vector + keyword</button><span class="arrow" aria-hidden="true">──▶</span>
+      <button type="button" class="node" data-info="Reciprocal rank fusion: score = Σ 1 / (60 + rank) across the lanes. Ranks, not raw scores, so a cosine distance and a text-search rank can be combined without calibrating one against the other."><small>fuse</small>RRF</button><span class="arrow" aria-hidden="true">──▶</span>
+      <button type="button" class="node" data-info="Relevance gate: keep a row if its distance is ≤ 0.38, or if it has a keyword hit and is within 0.10 of the best distance. Nearest-neighbour search always returns something; the gate is what lets the answer be nothing."><small>gate</small>Relevance floor</button><span class="arrow" aria-hidden="true">──▶</span>
+      <button type="button" class="node" data-info="The product backend maps courses to what the store actually sells (course, bundle, batch), applies publish state, region and hidden lessons, and runs a title lane that always works even with AI off. Title hits first, then content."><small>access</small>Store visibility</button><span class="arrow" aria-hidden="true">──▶</span>
+      <button type="button" class="node dst" data-info="Overview: the top 6 allowed excerpts go to the model at temperature 0.2 with an 8s cap. It writes 2–4 sentences from those excerpts only, or answers NONE, which becomes a null overview."><small>answer</small>Results + overview</button>
+    </div>
+    <p class="detail" aria-live="polite"><span class="d">›</span> click a stage to inspect it</p>
+
+    <p class="cmd"><span class="ps">$</span> ai-search --explain <span class="path">"how do I build a gundam model"</span> <span class="c"># toggle the lanes. illustrative store.</span></p>
+    <div class="toggle" role="group" aria-label="Search lanes">
+      <button type="button" data-arm="vec" aria-pressed="true">vector lane</button>
+      <button type="button" data-arm="kw" aria-pressed="true">keyword lane</button>
+      <button type="button" data-arm="gate" aria-pressed="true">relevance gate</button>
+    </div>
+<pre class="out wrap" id="aisout" aria-live="polite"></pre>
+
+    <p class="cmd"><span class="ps">$</span> git log --grep=decision <span class="path">ai-search</span> <span class="c"># what I chose, what I rejected, why</span></p>
+<pre class="out wrap"><span class="k">reuse the AI chat's retrieval index</span>
+  <span class="d">over</span> a new embedding pipeline for v1
+  <span class="d">why</span>  ships retrieval without a new data pipeline; own embeddings come in phase 2
+<span class="k">keyword lane = OR of stemmed words, ranked</span>
+  <span class="d">over</span> websearch-style AND matching
+  <span class="d">why</span>  AND matched nothing for 83% of real questions
+<span class="k">index search depth set with SET LOCAL, per transaction</span>
+  <span class="d">over</span> a session-level SET
+  <span class="d">why</span>  the pooler runs transaction pooling, so session settings leak to other
+       clients. depth took recall from 22% → 65% at school scope, 70% → 84% per course
+<span class="k">cache only the AI service's answer, 10 min; recompute visibility every call</span>
+  <span class="d">over</span> caching the whole result
+  <span class="d">why</span>  a publish or a hide has to show up at once
+<span class="k">in-process cache + per-school budget + failure pause</span>
+  <span class="d">over</span> adding Redis
+  <span class="d">why</span>  no new dependency for a 10-minute cache; the per-pod ceiling is bounded
+<span class="k">title lane always runs, merged on the server</span>
+  <span class="d">over</span> the frontend merging two APIs
+  <span class="d">why</span>  one ordering, a correct limit, and no client re-implements the rules</pre>
+
+    <p class="cmd"><span class="ps">$</span> ./eval <span class="path">--set real-queries</span> <span class="c"># measured, not vibes</span></p>
+<pre class="out wrap"><span class="k">eval set</span>      37 real searches, verdicts by the content owner → <span class="s">31 pass</span> / <span class="r">6 fail</span>
+<span class="k">recall</span>        school scope <span class="n">22% → 65%</span> · course scope <span class="n">70% → 84%</span>
+<span class="k">weak spots</span>    broad one-word terms let loosely related lessons through · 2-letter
+              terms · Hindi/Hinglish queries · the overview repeats transcript typos
+<span class="k">caught</span>        a broad search summarised a <em>private</em> course for anonymous visitors.
+              fix: the overview now uses the exact same visibility rule as results.
+<span class="k">next</span>          tighten the gate, re-run all 37, ship only if every pass stays a pass
+
+<span class="n"># phase 2</span>
+embed course and lesson titles inside AlloyDB itself (768-dim, normalised), driven
+by a batched background job with a content-hash guard so unchanged rows are never
+re-embedded; ScaNN index built concurrently; a third lane fused with RRF. this is
+the reason the database moved to AlloyDB in the first place.</pre>
+<script>
+(() => {
+  const D = {
+    g: {t: 'Gunpla Model Building 101', d: 0.24, v: 1, k: 1},
+    m: {t: 'Mecha Anime Drawing',        d: 0.36, v: 2, k: 0},
+    r: {t: 'Intro to Robotics with Arduino', d: 0.44, v: 3, k: 3},
+    c: {t: 'Car Model Painting',         d: 0.52, v: 4, k: 2},
+    p: {t: 'Paper Craft for Kids',       d: 0.58, v: 5, k: 0},
+  };
+  const on = {vec: true, kw: true, gate: true};
+  const out = document.getElementById('aisout');
+  if (!out) return;
+  const pad = (x, n) => (x + ' '.repeat(n)).slice(0, n);
+  const render = () => {
+    const rows = Object.values(D).filter(r => (on.vec && r.v) || (on.kw && r.k)).map(r => ({
+      ...r, s: (on.vec && r.v ? 1 / (60 + r.v) : 0) + (on.kw && r.k ? 1 / (60 + r.k) : 0)
+    })).sort((a, b) => b.s - a.s);
+    if (!rows.length) { out.innerHTML = '<span class="r">no lanes on.</span> <span class="d">title lane still answers: aiUsed:false, never an error.</span>'; return; }
+    const best = Math.min(...rows.map(r => r.d));
+    const keep = r => !on.gate || r.d <= 0.38 || (on.kw && r.k && r.d <= best + 0.10);
+    let html = '<span class="d">' + pad('rrf', 8) + pad('dist', 7) + pad('lanes', 9) + 'lesson</span>\n';
+    let kept = 0;
+    rows.forEach(r => {
+      const ok = keep(r); if (ok) kept++;
+      const lanes = [(on.vec && r.v) ? 'v#' + r.v : '', (on.kw && r.k) ? 'k#' + r.k : ''].filter(Boolean).join(' ');
+      const line = pad(r.s.toFixed(4), 8) + pad(r.d.toFixed(2), 7) + pad(lanes, 9) + r.t;
+      html += ok ? '<span class="s">' + line + '</span>\n' : '<span class="d">' + line + '  ✗ below gate</span>\n';
+    });
+    html += '\n';
+    if (!on.gate) html += '<span class="r">gate off:</span> ' + kept + ' results for a one-product question. confident noise.';
+    else if (!on.vec) html += '<span class="r">keyword only:</span> "model" pulls in car painting. words, not meaning. the gate drops it.';
+    else if (!on.kw) html += '<span class="b">vector only:</span> fine here. exact words (product names, codes) are where this lane misses.';
+    else html += '<span class="s">' + kept + ' kept.</span> overview written from these lessons only; the rest is related, not an answer.';
+    out.innerHTML = html;
+  };
+  document.querySelectorAll('[data-arm]').forEach(b => b.addEventListener('click', () => {
+    on[b.dataset.arm] = !on[b.dataset.arm];
+    b.setAttribute('aria-pressed', on[b.dataset.arm]);
+    render();
+  }));
+  render();
+})();
+</script>
+  </section>
+
   <section id="experience" aria-labelledby="h-exp">
     <p class="cmd" id="h-exp"><span class="ps">$</span> journalctl -u <span class="path">career.service</span> --reverse <span class="d">| grep</span> <span class="sig" id="grepval">-E '.*'</span></p>
     <div class="filters" role="group" aria-label="Filter log by type">
@@ -385,9 +547,9 @@ Heterogeneous migration with a blue-green cluster:
         <li><span class="lvl migr">[MIGR]</span><span>Built a real-time <strong>CDC pipeline</strong> with DataStream, Dataflow and Pub/Sub to keep data in sync during the move with minimal downtime.</span></li>
         <li><span class="lvl arch">[ARCH]</span><span>Made the backend <strong>vendor-agnostic</strong> with the Strategy Pattern: authenticator and cloud provider became configuration, not hardcoded dependencies. That groundwork made the multi-cloud migration possible.</span></li>
         <li><span class="lvl migr">[MIGR]</span><span>Migrated <strong>OpenSearch and AWS Lambda</strong> workloads in the team push that moved critical infrastructure from <strong>AWS to GCP</strong> in a <span class="m">10-day</span> window.</span></li>
-        <li><span class="lvl ship">[SHIP]</span><span>Build features on <strong>Superlive</strong>, the live class streaming platform, including automatic session recording in the Go-based <strong>LiveKit WebRTC</strong> media server. Primary point of contact for the area. The stack includes a Node.js/Fastify resource manager that schedules Linode VMs through BullMQ.</span></li>
+        <li><span class="lvl ship">[SHIP]</span><span>Build features on <strong>Superlive</strong>, the live class streaming platform, including automatic session recording in the Go-based <strong>LiveKit WebRTC</strong> media server: recording that starts itself when the host joins, and a blank-video fallback so a class where nobody turns on a camera still produces a recording instead of a failed one. Primary point of contact for the area. The stack includes a Node.js/Fastify resource manager that schedules Linode VMs through BullMQ.</span></li>
         <li><span class="lvl migr">[MIGR]</span><span>Moved backend services and async workers from instances to <strong>GKE</strong>, deployed with Helm.</span></li>
-        <li><span class="lvl arch">[ARCH]</span><span>Designing <strong>natural-language course discovery</strong>: RAG over embeddings stored in AlloyDB, resolving open-ended queries into courses, articles and assessments.</span></li>
+        <li><span class="lvl ship">[SHIP]</span><span>Lead and developer on <strong>AI search</strong> v1: natural-language search over a school&rsquo;s lesson content with hybrid vector + keyword retrieval, RRF fusion and a relevance gate, plus a grounded AI overview. Access stays with the product backend and search never errors. Recall at school scope 22% → 65%; 31 of 37 real queries pass the eval set. In review, not on prod yet.</span></li>
         <li><span class="lvl ship">[SHIP]</span><span>Built a <strong>Coding Challenge</strong> module with secure sandboxed code execution for interactive programming assessments.</span></li>
         <li><span class="lvl oncall">[PAGE]</span><span><strong>On-call</strong> for production: API downtime, database issues, failed deploys. Wired CloudWatch monitoring into Sidekiq workloads, cutting incident response time by <span class="m">40%</span>.</span></li>
         <li><span class="lvl ship">[SHIP]</span><span>Automated CI/CD on <strong>AWS ECS + CodePipeline</strong>, cutting deploy time by <span class="m">60%</span>.</span></li>
@@ -483,26 +645,6 @@ Heterogeneous migration with a blue-green cluster:
     </div>
   </section>
 
-  <section id="now" aria-labelledby="h-now">
-    <p class="cmd" id="h-now"><span class="ps">$</span> git log --oneline -1 <span class="path">feature/course-discovery</span></p>
-<pre class="out wrap"><span class="r">(WIP)</span> design natural-language course discovery with RAG over AlloyDB
-
-<span class="d"># a learner types "how to build gundam" and gets courses from that school,
-# each with a one-line reason grounded in lesson transcripts.</span>
-<span class="k">rule 1</span> retrieval is always scoped to one school
-<span class="k">rule 2</span> generated text may only restate what was retrieved. no world knowledge.
-<span class="k">rule 3</span> below a relevance floor, return <span class="b">nothing</span>. nearest-neighbour search on a
-       small corpus always finds <em>something</em>; confident wrong answers are worse.</pre>
-    <div class="pipe" data-pipe aria-label="RAG course discovery design, click a stage for details">
-      <button type="button" class="node src" data-info="Query: open-ended questions in plain language from learners."><small>input</small>Question</button><span class="arrow" aria-hidden="true">──▶</span>
-      <button type="button" class="node" data-info="Embeddings: the question is turned into a vector for semantic search."><small>embed</small>Embeddings</button><span class="arrow" aria-hidden="true">──▶</span>
-      <button type="button" class="node" data-info="AlloyDB: stores embeddings for the catalog and runs the vector search."><small>vector store</small>AlloyDB</button><span class="arrow" aria-hidden="true">──▶</span>
-      <button type="button" class="node" data-info="Retrieval-augmented generation: retrieved content grounds the answer."><small>generate</small>RAG</button><span class="arrow" aria-hidden="true">──▶</span>
-      <button type="button" class="node dst" data-info="Results: related courses, articles and assessments across the catalog."><small>output</small>Courses · articles · tests</button>
-    </div>
-    <p class="detail" aria-live="polite"><span class="d">›</span> click a stage to inspect it</p>
-  </section>
-
   <section id="oncall" aria-labelledby="h-oncall">
     <p class="cmd" id="h-oncall"><span class="ps">$</span> pagerctl simulate <span class="c"># a replay of the kinds of incidents I handle. pick one.</span></p>
     <div class="toggle" role="group" aria-label="Trigger a simulated incident">
@@ -585,7 +727,7 @@ eshan   <span class="n">2048</span>  <span class="n">42.0</span>  <span class="s
   <header class="sp-head">
     <h1>Eshan Pandey</h1>
     <p class="sp-role">Platform &amp; Backend Engineer · Bangalore, India</p>
-    <p class="sp-lead">I build and run the systems behind web products: databases, cloud infrastructure and live video. 3 years in production on Google Cloud and AWS, working in Go and Ruby on Rails.</p>
+    <p class="sp-lead">I build and run the systems behind web products: databases, cloud infrastructure, live video and now AI search. Working on Google Cloud and AWS, in Go and Ruby on Rails.</p>
     <p class="sp-links"><a href="#sp-contact">Contact</a> · <a href="https://github.com/eshanpandey" target="_blank" rel="noopener">GitHub</a> · <a href="https://leetcode.com/u/03_Eshan/" target="_blank" rel="noopener">LeetCode</a></p>
   </header>
 
@@ -594,6 +736,7 @@ eshan   <span class="n">2048</span>  <span class="n">42.0</span>  <span class="s
     <ul class="sp-list">
       <li><strong>Moved the company's main database</strong> from MySQL to AlloyDB (PostgreSQL). All 365 tables were checked before switching over, no data was lost, and the switch fit inside a 3-hour overnight window.</li>
       <li><strong>Helped move core infrastructure from AWS to Google Cloud in 10 days.</strong> Won the Bravo Award (2025) for it.</li>
+      <li><strong>Built AI search (v1)</strong>: learners and visitors can search a school&rsquo;s lessons in plain language and get matching products plus a short AI summary written only from that school&rsquo;s content. Tested on 37 real searches, 31 pass. In review, not live yet.</li>
       <li><strong>Built automatic recording</strong> for Superlive, the company's live-class video platform, and I'm the main contact for that area.</li>
       <li><strong>Deployments 60% faster</strong> and <strong>incident response 40% faster</strong> through better automation and monitoring.</li>
     </ul>
@@ -602,7 +745,7 @@ eshan   <span class="n">2048</span>  <span class="n">42.0</span>  <span class="s
   <section class="sp-sec">
     <h2>Experience</h2>
     <div class="sp-job"><div class="sp-jh"><strong>Learnyst</strong> · Software Engineer<span>May 2024 – present</span></div>
-      <p>Database migrations, moving services onto Kubernetes (GKE), live video with LiveKit and WebRTC, on-call for production, and now designing AI-powered course search.</p></div>
+      <p>Database migrations, moving services onto Kubernetes (GKE), live video with LiveKit and WebRTC, on-call for production, and building AI search.</p></div>
     <div class="sp-job"><div class="sp-jh"><strong>EXL Service</strong> · Graduate Engineer Trainee<span>Oct 2023 – Mar 2024</span></div>
       <p>Python data engineering and Jenkins deployment automation.</p></div>
     <div class="sp-job"><div class="sp-jh"><strong>LCEPL</strong> · Software Development Intern<span>Apr 2022 – Oct 2022</span></div>
@@ -614,7 +757,8 @@ eshan   <span class="n">2048</span>  <span class="n">42.0</span>  <span class="s
     <ul class="sp-list">
       <li>Measure before deciding. The database move started with a benchmark of about 1.5 million requests.</li>
       <li>Always keep a way back. The old database stayed untouched, so undoing the switch was one DNS change.</li>
-      <li>Write up the bugs that fail quietly. The terminal version has seven short postmortems about bugs that never threw an error.</li>
+      <li>Write up the bugs that fail quietly. The terminal version has eight short postmortems about bugs that never threw an error.</li>
+      <li>Review my own wins too. The database move lost no data, and I still wrote down where its checks were weaker than they looked, so the next migration starts stronger.</li>
     </ul>
   </section>
 
@@ -625,7 +769,7 @@ eshan   <span class="n">2048</span>  <span class="n">42.0</span>  <span class="s
       <dt>Backend</dt><dd>Ruby on Rails, Node.js (Fastify), GraphQL, REST, Sidekiq, BullMQ</dd>
       <dt>Cloud</dt><dd>Google Cloud (GKE, AlloyDB, Dataflow, Pub/Sub), AWS (ECS, Lambda), Kubernetes, Helm, Docker</dd>
       <dt>Data</dt><dd>PostgreSQL, MySQL, Redis, Kafka, OpenSearch</dd>
-      <dt>Real-time &amp; AI</dt><dd>WebRTC, LiveKit, semantic search, embeddings, RAG</dd>
+      <dt>Real-time &amp; AI</dt><dd>WebRTC, LiveKit, hybrid search, embeddings, RAG</dd>
     </dl>
   </section>
 
@@ -817,7 +961,7 @@ eshan   <span class="n">2048</span>  <span class="n">42.0</span>  <span class="s
   perf         puma tuning lab
   tools        things I built to stay safe
   systems      superlive architecture + strategy demo
-  now          what I'm building now
+  aisearch     how AI search works
   incident     page me (api | db | deploy)
   cd &lt;dir&gt;     jump to a section (see ls)
   skin &lt;name&gt;  sodium | phosphor | greenbar
@@ -826,12 +970,12 @@ eshan   <span class="n">2048</span>  <span class="n">42.0</span>  <span class="s
   sudo         try it
   clear        clear the screen`,
     whoami: () => `Eshan Pandey · platform &amp; backend engineer @ Learnyst · Bangalore
-3 years on AWS + GCP. Go, Ruby on Rails, Kubernetes, WebRTC.`,
+GCP + AWS. Go, Ruby on Rails, Kubernetes, WebRTC, AI search.`,
     stack: () => `<span class="k">lang</span>    go ruby js python sql solidity
 <span class="k">infra</span>   gke helm docker ecs lambda linode
 <span class="k">data</span>    postgres mysql alloydb redis opensearch kafka pubsub
 <span class="k">rt</span>      webrtc livekit sfu
-<span class="k">ai</span>      rag embeddings vector-search claude-api`,
+<span class="k">ai</span>      hybrid search, rrf, embeddings, rag, claude-api`,
     migrations: () => `<span class="s">✔</span> mysql → postgresql   (core app db, 365/365 tables, 0 rows lost, 3h window)
 <span class="s">✔</span> aws → gcp            (opensearch + lambda, 10-day window, Bravo Award)
 <span class="s">✔</span> vms → gke            (services + async workers, helm)`,
@@ -846,17 +990,18 @@ leetcode <a href="https://leetcode.com/u/03_Eshan/" target="_blank" rel="noopene
     leetcode: () => `<a href="https://leetcode.com/u/03_Eshan/" target="_blank" rel="noopener">leetcode.com/u/03_Eshan</a>`,
     systems: () => { go('systems'); return `superlive: fastify → bullmq → linode vms → livekit (go/webrtc) → recording
 strategy pattern demo below it. scrolled you there.`; },
-    now: () => { go('now'); return `(WIP) natural-language course discovery: RAG over embeddings in AlloyDB`; },
+    aisearch: () => { go('aisearch'); return `ai search v1: vector + keyword lanes → RRF → relevance gate → store visibility → grounded overview. scrolled you there.`; },
+    now: () => { go('aisearch'); return `building AI search v1 (in review), next: metadata embeddings inside AlloyDB`; },
     incident: (a) => { const k = INC[a] ? a : 'api'; go('oncall'); runIncident(k); return `paging eshan (simulation: ${k}). watch the pager section.`; },
-    cd: (a) => { const id = {'/':'whoami','~':'whoami',career:'experience',runbooks:'migration',wip:'now',pager:'oncall',bin:'tools'}[a] || a; if (a && document.getElementById(id)) { go(id); return `<span class="d">cd /${esc(a)}</span>`; } return `<span class="r">cd: no such section: ${esc(a || '')}</span> <span class="d">(try ls)</span>`; },
-    postmortems: () => { go('postmortems'); return `7 postmortems, all bugs that threw no errors. click one to open.`; },
+    cd: (a) => { const id = {'/':'whoami','~':'whoami',career:'experience',runbooks:'migration',wip:'aisearch','ai-search':'aisearch',pager:'oncall',bin:'tools'}[a] || a; if (a && document.getElementById(id)) { go(id); return `<span class="d">cd /${esc(a)}</span>`; } return `<span class="r">cd: no such section: ${esc(a || '')}</span> <span class="d">(try ls)</span>`; },
+    postmortems: () => { go('postmortems'); return `8 postmortems, all bugs that threw no errors. click one to open.`; },
     perf: () => { go('perf'); return `puma workers × threads lab. flip the config.`; },
     tools: () => { go('tools'); return `pg_compat_scan · fingerprint gate · live alerts`; },
     cutover: () => { go('migration'); setTimeout(() => document.getElementById('migrun').click(), 400); return `replaying cutover night...`; },
     skin: (a) => (window.__setSkin && window.__setSkin(a)) ? `skin set to ${esc(a)}` : `skins: sodium  phosphor  greenbar  <span class="d">(usage: skin phosphor, or press t)</span>`,
     simple: () => { document.querySelector('[data-view-toggle]').click(); return 'switching to the simple version'; },
     sudo: () => `<span class="r">guest is not in the sudoers file. This incident will be reported.</span>`,
-    ls: () => `whoami/  metrics/  runbooks/  postmortems/  career/  systems/  perf/  tools/  wip/  pager/  stack/  projects/  offhours/  contact/  shell/`,
+    ls: () => `whoami/  metrics/  runbooks/  postmortems/  ai-search/  career/  systems/  perf/  tools/  pager/  stack/  projects/  offhours/  contact/  shell/`,
     offhours: () => `<span class="k">games</span>  Skyrim, James Bond
 <span class="k">books</span>  reading whenever I can`,
     exit: () => `<span class="d">there is no exit. only on-call.</span>`,
